@@ -1,0 +1,13 @@
+NO ESTÁN SOLOS - ARCHIVOS SEPARADOS
+
+1. Extrae todos los archivos de esta carpeta en la misma carpeta de tu proyecto.
+2. Conserva tu archivo estilos.css original en esa misma carpeta.
+3. Conserva también las imágenes: logo.jpeg, desaparicion.jpg, busqueda.jpg,
+   foto1.jpg, foto2.jpg, foto3.jpg y foto4.jpg.
+4. Abre la carpeta completa en Visual Studio Code.
+5. Inicia Live Server desde index.html. No abras index.html con doble clic,
+   porque cargar.js utiliza fetch() para insertar los fragmentos HTML.
+6. Verifica que los nombres y ubicaciones de los archivos coincidan.
+
+El formulario valida los datos localmente; como en tu código original, todavía
+necesita conectarse a un servicio de envío para recibir mensajes.
